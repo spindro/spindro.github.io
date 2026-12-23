@@ -1,87 +1,24 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Indro Spinelli</title>
+    <title>Spinelli’s Lab · Research and news</title>
     <link>https://spindro.github.io/</link>
-    <description>Recent content on Indro Spinelli</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <description>Indro Spinelli’s research group at Sapienza University of Rome studies cooperation between AI agents, robot learning and AI safety.</description>
     <language>en</language>
-    <copyright>© 2024 by Indro Spinelli. &lt;a href=&#39;https://spindro.github.io/privacy&#39;&gt;Privacy policy&lt;/a&gt;.</copyright><atom:link href="https://spindro.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://spindro.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>How model labels affect AI cooperation</title>
+      <link>https://spindro.github.io/research/identity/</link>
+      <guid>https://spindro.github.io/research/identity/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 &#43;0000</pubDate>
+      <description>Compare how 9, 12 or 25 AI agents performed when model names were hidden, accurate or shuffled in Xavier Del Giudice’s ICLR 2027 study.</description>
+    </item>
     <item>
       <title>News</title>
       <link>https://spindro.github.io/news/</link>
-      <pubDate>Mon, 23 Dec 2024 00:00:00 +0000</pubDate>
-      
       <guid>https://spindro.github.io/news/</guid>
-      <description>&lt;p&gt;&lt;strong&gt;Dec 2026&lt;/strong&gt; &lt;span&gt;&lt;a href=&#34;https://robocurve.org/blog/open-benchmark-preview/#leaderboard&#34;&gt;PINlab placed 5th out of 72 teams in the Robocurve challenge&lt;/a&gt;. The organizers shortlisted 34 of our tasks for the robotics benchmark.&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Dec 2026&lt;/strong&gt; &lt;span&gt;Two of our papers were accepted at &lt;a href=&#34;https://iclr.cc/Conferences/2027&#34;&gt;ICLR 2027&lt;/a&gt;.&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Dec 2026&lt;/strong&gt; &lt;span&gt;I’m serving as an Area Chair for &lt;a href=&#34;https://cvpr.thecvf.com/Conferences/2027&#34;&gt;CVPR 2027&lt;/a&gt;.&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Aug 2026&lt;/strong&gt; &lt;span&gt;&lt;a href=&#34;https://arxiv.org/abs/2604.20348&#34;&gt;Bimanual Robot Manipulation via Multi-Agent In-Context Learning&lt;/a&gt; is accepted at CoRL 2026.&lt;/span&gt;&lt;/p&gt;</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 &#43;0000</pubDate>
+      <description>Research news from Indro Spinelli and collaborators, including ICLR 2027 papers, the Robocurve challenge and conference service.</description>
     </item>
-    
-    <item>
-      <title>Activities</title>
-      <link>https://spindro.github.io/activities/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>https://spindro.github.io/activities/</guid>
-      <description>Talks FAIR General Conference Building A Unified Model for Motion, Scene, and Text Retrieval
-TUM Workshop on Machine Learning and Medical Robotics Human Motion Generation: A Pathway to Safer, Physical Intelligence
-Parco archeologico del Colosseo Weed Classification at the Colosseo
-LoG MeetUp Trento Explainable Graph Neural Networks
-Università della Svizzera Italiana Fair Graph Representation Learning
-Roma Tre University Graph Machine Learning
-Enel Third Global Data Meetup Graph and geometric deep learning</description>
-    </item>
-    
-    <item>
-      <title>Background</title>
-      <link>https://spindro.github.io/about/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>https://spindro.github.io/about/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Privacy policy</title>
-      <link>https://spindro.github.io/privacy/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>https://spindro.github.io/privacy/</guid>
-      <description>Links to other websites Other websites referenced here may collect information about you, use cookies, embed additional tracking services from third parties, and record your interaction with that embedded content, including your interaction with the embedded content if you have an account and are signed in to that website.</description>
-    </item>
-    
-    <item>
-      <title>Publications</title>
-      <link>https://spindro.github.io/publications/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>https://spindro.github.io/publications/</guid>
-      <description>Conferences Model Priming: Unverified Handoffs for Efficient Decoding
-M Migliarini, V Santini, L Moresca, I Spinelli, F Galasso Accepted at the International Conference on Learning Representations (ICLR) 2027 Prompted Identity Degrades Cooperation in Multi-Agent LLM Systems
-X Del Giudice, A Palma, M Migliarini, F Galasso, I Spinelli Accepted at the International Conference on Learning Representations (ICLR) 2027 Bimanual Robot Manipulation via Multi-Agent In-Context Learning
-A Palma, I Spinelli, V Prasad, L Scofano, Y Jin, G Chalvatzaki, F Galasso In Proc.</description>
-    </item>
-    
-    <item>
-      <title>Students</title>
-      <link>https://spindro.github.io/students/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>https://spindro.github.io/students/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Teaching &amp; students</title>
-      <link>https://spindro.github.io/teaching/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>https://spindro.github.io/teaching/</guid>
-      <description>Thesis Possible thesis projects in Spinelli’s Lab include:
-Physical AI. Build a simulation of a tabletop task from video and use it to evaluate a robot policy. The goal is to find which visual and physical details matter for transfer to new scenes or a real robot. AI Safety. Benchmark how a vision-language agent handles ambiguous instructions or missing information in simulation. The goal is to measure when asking for clarification or pausing reduces errors without blocking routine tasks.</description>
-    </item>
-    
   </channel>
 </rss>

@@ -2,18 +2,21 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://spindro.github.io/research/identity/</loc>
+    <lastmod>2026-12-23T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>https://spindro.github.io/news/</loc>
-    <lastmod>2024-12-23T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-22T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://spindro.github.io/</loc>
   </url><url>
     <loc>https://spindro.github.io/activities/</loc>
   </url><url>
-    <loc>https://spindro.github.io/about/</loc>
-  </url><url>
     <loc>https://spindro.github.io/privacy/</loc>
   </url><url>
     <loc>https://spindro.github.io/publications/</loc>
+  </url><url>
+    <loc>https://spindro.github.io/collaborate/</loc>
   </url><url>
     <loc>https://spindro.github.io/students/</loc>
   </url><url>

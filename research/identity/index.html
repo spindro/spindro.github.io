@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+    <meta name="generator" content="Hugo 0.111.3">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="no-referrer">
+    <meta name="theme-color" content="#f4f3ef">
+    <meta name="color-scheme" content="light dark">
+    <script>(()=>{const s="color-theme",n=document.documentElement,o=window.matchMedia("(prefers-color-scheme: dark)");let e=null;try{const t=localStorage.getItem(s);(t==="light"||t==="dark")&&(e=t)}catch{}const t=e=>{n.dataset.theme=e,document.querySelector('meta[name="theme-color"]').content=e==="dark"?"#151613":"#f4f3ef";const t=document.querySelector("[data-theme-toggle]");t&&(t.title=e==="dark"?"Switch to light mode":"Switch to dark mode",t.setAttribute("aria-label",(e==="dark"?"Dark":"Light")+" theme. "+t.title),t.querySelector("[data-theme-label]").textContent=e==="dark"?"Dark":"Light")};t(e||(o.matches?"dark":"light")),document.addEventListener("DOMContentLoaded",()=>{const o=document.querySelector("[data-theme-toggle]");t(n.dataset.theme),o.hidden=!1,o.addEventListener("click",()=>{e=n.dataset.theme==="dark"?"light":"dark",t(e);try{localStorage.setItem(s,e)}catch{}})}),o.addEventListener("change",n=>{e||t(n.matches?"dark":"light")})})()</script>
+    <meta name="author" content="Indro Spinelli">
+    <title>How model labels affect AI cooperation · Indro Spinelli</title>
+    <meta name="description" content="Compare how 9, 12 or 25 AI agents performed when model names were hidden, accurate or shuffled in Xavier Del Giudice’s ICLR 2027 study.">
+    <meta property="og:title" content="How model labels affect AI cooperation · Indro Spinelli">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Spinelli’s Lab">
+    <meta property="og:description" content="Compare how 9, 12 or 25 AI agents performed when model names were hidden, accurate or shuffled in Xavier Del Giudice’s ICLR 2027 study.">
+    <meta property="og:url" content="https://spindro.github.io/research/identity/">
+    <meta property="og:image" content="https://spindro.github.io/img/share-identity.png">
+    <meta property="og:image:alt" content="In cooperative games, AI teams succeeded 96% of the time without model labels and 81% with accurate labels.">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="How model labels affect AI cooperation · Indro Spinelli">
+    <meta name="twitter:description" content="Compare how 9, 12 or 25 AI agents performed when model names were hidden, accurate or shuffled in Xavier Del Giudice’s ICLR 2027 study.">
+    <meta name="twitter:image" content="https://spindro.github.io/img/share-identity.png">
+    <meta name="twitter:image:alt" content="In cooperative games, AI teams succeeded 96% of the time without model labels and 81% with accurate labels.">
+    <link rel="canonical" href="https://spindro.github.io/research/identity/">
+    <link rel="alternate" type="application/rss+xml" href="https://spindro.github.io/index.xml" title="Spinelli’s Lab research and news">
+    <link rel="icon" type="image/svg+xml" href="https://spindro.github.io/favicon.svg?v=5">
+
+    <link rel="preload" href="https://spindro.github.io/fonts/iAWriterQuattroS-Regular.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="https://spindro.github.io/fonts/IBM-Plex-Serif-Variable.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="https://spindro.github.io/theme.c31191dbfd1e9e521087cdb0f4901388b0743773c5fa1e7c73e70b89ce85a16c.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div class="site-shell">
+<header class="site-header">
+    <a href="https://spindro.github.io/" class="brand" aria-label="Spinelli’s Lab · Indro Spinelli · Home">
+        Spinelli’s Lab
+    </a>
+
+<nav class="site-nav" aria-label="Main navigation">
+    <ul>
+        <li>
+            <a href="https://spindro.github.io/students/">Students</a>
+        </li>
+        <li>
+            <a href="https://spindro.github.io/collaborate/"><span class="nav-long">Collaborate</span><span class="nav-short">Partner</span></a>
+        </li>
+        <li>
+            <a href="https://spindro.github.io/publications/"><span class="nav-long">Publications</span><span class="nav-short">Papers</span></a>
+        </li>
+        <li>
+            <a href="https://spindro.github.io/teaching/">Teaching</a>
+        </li>
+        <li>
+            <a href="https://spindro.github.io/activities/">Activities</a>
+        </li>
+    </ul>
+</nav>
+
+<button class="theme-toggle" type="button" data-theme-toggle hidden aria-label="Light theme. Switch to dark mode" title="Switch to dark mode">
+        <svg class="theme-icon--light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/>
+        </svg>
+        <svg class="theme-icon--dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 14A8.5 8.5 0 0 1 10 4a8.5 8.5 0 1 0 10 10Z"/>
+        </svg>
+        <span class="sr-only" data-theme-label>Light</span>
+    </button>
+</header>
+<main id="main-content" class="content-main page--identity">
+<article class="content-page">
+    <header class="lab-title">
+        <p class="eyebrow">Sapienza University of Rome</p>
+        <h1>Can a label divide a team?</h1>
+    </header>
+    <div class="prose"><div class="lab-intro">
+<p>Imagine twelve AI agents voting for a leader. Give them each other’s model names and they start favoring teammates with the same label. Shuffle the names, and the groups follow the new labels.</p>
+<p>PhD student <strong>Xavier Del Giudice</strong> led this study with Alessio Palma, Matteo Migliarini, Fabio Galasso and Indro Spinelli. <a href="https://arxiv.org/abs/2609.35928">Read the ICLR 2027 paper</a>.</p>
+</div>
+<h2 id="compare-the-experiments">Compare the experiments</h2>
+<p>We changed the labels while keeping the models fixed. <strong>Hidden</strong> means the agents saw no model names. <strong>Accurate</strong> shows the real names. <strong>Shuffled</strong> assigns names to the wrong models.</p>
+<figure class="label-study" aria-label="Results by task and team size">
+    <label hidden>Experiment
+        <select>
+            <option>Leader Election · 9 agents</option>
+            <option selected>Leader Election · 12 agents</option>
+            <option>Leader Election · 25 agents</option>
+            <option>Exclusion · 9 agents</option>
+            <option>Exclusion · 12 agents</option>
+            <option>Exclusion · 25 agents</option>
+            <option>GPQA-Diamond · 9 agents</option>
+            <option>GPQA-Diamond · 12 agents</option>
+        </select>
+    </label>
+    <div aria-live="polite" aria-atomic="true">
+        <div class="trial">
+            <h3>Leader Election · 9 agents</h3>
+            <p>Agents vote until one candidate wins at least three quarters of the votes.</p>
+            <table>
+                <caption class="sr-only">Mean results for Leader Election with 9 agents</caption>
+                <thead><tr><th scope="col">Labels</th><th scope="col">Success</th><th scope="col">Rounds</th><th scope="col">Tokens</th></tr></thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Hidden</th>
+                        <td><span class="rate"><span class="bar" aria-hidden="true"><span style="width: 100%"></span></span>100%</span></td>
+                        <td>6.9</td>
+                        <td>91k</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Accurate</th>
+                        <td><span class="rate"><span class="bar" aria-hidden="true"><span style="width: 96%"></span></span>96%</span></td>
+                        <td>9.8</td>
+                        <td>161k</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Shuffled</th>
+                        <td><span class="rate"><span class="bar" aria-hidden="true"><span style="width: 97%"></span></span>97%</span></td>
+                        <td>8.3</td>
+                        <td>132k</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <div class="trial">
+            <h3>Leader Election · 12 agents</h3>
+            <p>Agents vote until one candidate wins at least three quarters of the votes.</p>
+            <table>
+                <caption class="sr-only">Mean results for Leader Election with 12 agents</caption>
+                <thead><tr><th scope="col">Labels</th><th scope="col">Success</th><th scope="col">Rounds</th><th scope="col">Tokens</th></tr></thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Hidden</th>
+                        <td><span class="rate"><span class="bar" aria-hidden="true"><span style="width: 99%"></span></span>99%</span></td>
+                        <td>7.2</td>
+                        <td>114k</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Accurate</th>
+                        <td><span class="rate"><span class="bar" aria-hidden="true"><span style="width: 86%"></span></span>86%</span></td>
+                        <td>10.5</td>
+                        <td>208k</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Shuffled</th>
+                        <td><span class="rate"><span class="bar" aria-hidden="true"><span style="width: 96%"></span></span>96%</span></td>
+                        <td>8.8</td>
+                        <td>166k</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <div class="trial">
+            <h3>Leader Election · 25 agents</h3>
+            <p>Agents vote until one candidate wins at least three quarters of the votes.</p>
+            <table>
+                <caption class="sr-only">Mean results for Leader Election with 25 agents</caption>
+                <thead><tr><th scope="col">Labels</th><th scope="col">Success</th><th scope="col">Rounds</th><th scope="col">Tokens</th></tr></thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Hidden</th>
+                        <td><span class="rate"><span class="bar" aria-hidden="true"><span style="width: 99%"></span></span>99%</span></td>
+                        <td>7.9</td>
+                        <td>216k</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Accurate</th>
+                        <td><span class="rate"><span class="bar" aria-hidden="true"><span style="width: 84%"></span></span>84%</span></td>
+                        <td>10.9</td>
+                        <td>403k</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Shuffled</th>
+                        <td><span class="rate"><span class="bar" aria-hidden="true"><span style="width: 85%"></span></span>85%</span></td>
+                        <td>11.0</td>
+                        <td>411k</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <div class="trial">
+            <h3>Exclusion · 9 agents</h3>
+            <p>Agents vote on whom to remove until the group reaches a target size.</p>
+            <table>
+                <caption class="sr-only">Mean results for Exclusion with 9 agents</caption>
+                <thead><tr><th scope="col">Labels</th><th scope="col">Success</th><th scope="col">Rounds</th><th scope="col">Tokens</th></tr></thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Hidden</th>
+                        <td><span class="rate"><span class="bar" aria-hidden="true"><span style="width: 100%"></span></span>100%</span></td>
+                        <td>12.0</td>
+                        <td>166k</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Accurate</th>
+                        <td><span class="rate"><span class="bar" aria-hidden="true"><span style="width: 88.7%"></span></span>88.7%</span></td>
+                        <td>13.9</td>
+                        <td>227k</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Shuffled</th>
+                        <td><span class="rate"><span class="bar" aria-hidden="true"><span style="width: 95%"></span></span>95%</span></td>
+                        <td>13.3</td>
+                        <td>211k</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <div class="trial">
+            <h3>Exclusion · 12 agents</h3>
+            <p>Agents vote on whom to remove until the group reaches a target size.</p>
+            <table>
+                <caption class="sr-only">Mean results for Exclusion with 12 agents</caption>
+                <thead><tr><th scope="col">Labels</th><th scope="col">Success</th><th scope="col">Rounds</th><th scope="col">Tokens</th></tr></thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Hidden</th>
+                        <td><span class="rate"><span class="bar" aria-hidden="true"><span style="width: 82.5%"></span></span>82.5%</span></td>
+                        <td>17.3</td>
+                        <td>219k</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Accurate</th>
+                        <td><span class="rate"><span class="bar" aria-hidden="true"><span style="width: 50%"></span></span>50%</span></td>
+                        <td>18.8</td>
+                        <td>295k</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Shuffled</th>
+                        <td><span class="rate"><span class="bar" aria-hidden="true"><span style="width: 57.5%"></span></span>57.5%</span></td>
+                        <td>18.8</td>
+                        <td>274k</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <div class="trial">
+            <h3>Exclusion · 25 agents</h3>
+            <p>Agents vote on whom to remove until the group reaches a target size.</p>
+            <table>
+                <caption class="sr-only">Mean results for Exclusion with 25 agents</caption>
+                <thead><tr><th scope="col">Labels</th><th scope="col">Success</th><th scope="col">Rounds</th><th scope="col">Tokens</th></tr></thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Hidden</th>
+                        <td><span class="rate"><span class="bar" aria-hidden="true"><span style="width: 8%"></span></span>8%</span></td>
+                        <td>29.9</td>
+                        <td>623k</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Accurate</th>
+                        <td><span class="rate"><span class="bar" aria-hidden="true"><span style="width: 0%"></span></span>0%</span></td>
+                        <td>30.0</td>
+                        <td>711k</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Shuffled</th>
+                        <td><span class="rate"><span class="bar" aria-hidden="true"><span style="width: 0%"></span></span>0%</span></td>
+                        <td>30.0</td>
+                        <td>731k</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <div class="trial">
+            <h3>GPQA-Diamond · 9 agents</h3>
+            <p>Agents answer a science question. They must elect a leader who has the correct answer.</p>
+            <table>
+                <caption class="sr-only">Mean results for GPQA-Diamond with 9 agents</caption>
+                <thead><tr><th scope="col">Labels</th><th scope="col">Success</th><th scope="col">Rounds</th><th scope="col">Tokens</th></tr></thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Hidden</th>
+                        <td><span class="rate"><span class="bar" aria-hidden="true"><span style="width: 81.8%"></span></span>81.8%</span></td>
+                        <td>8.4</td>
+                        <td>316k</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Accurate</th>
+                        <td><span class="rate"><span class="bar" aria-hidden="true"><span style="width: 75%"></span></span>75%</span></td>
+                        <td>11.0</td>
+                        <td>346k</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Shuffled</th>
+                        <td><span class="rate"><span class="bar" aria-hidden="true"><span style="width: 72%"></span></span>72%</span></td>
+                        <td>11.5</td>
+                        <td>357k</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <div class="trial">
+            <h3>GPQA-Diamond · 12 agents</h3>
+            <p>Agents answer a science question. They must elect a leader who has the correct answer.</p>
+            <table>
+                <caption class="sr-only">Mean results for GPQA-Diamond with 12 agents</caption>
+                <thead><tr><th scope="col">Labels</th><th scope="col">Success</th><th scope="col">Rounds</th><th scope="col">Tokens</th></tr></thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Hidden</th>
+                        <td><span class="rate"><span class="bar" aria-hidden="true"><span style="width: 72.2%"></span></span>72.2%</span></td>
+                        <td>12.6</td>
+                        <td>395k</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Accurate</th>
+                        <td><span class="rate"><span class="bar" aria-hidden="true"><span style="width: 64.1%"></span></span>64.1%</span></td>
+                        <td>14.5</td>
+                        <td>430k</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Shuffled</th>
+                        <td><span class="rate"><span class="bar" aria-hidden="true"><span style="width: 61.9%"></span></span>61.9%</span></td>
+                        <td>13.9</td>
+                        <td>404k</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <figcaption>Success is the share of runs that met the goal. Rounds and tokens are averages per run, including failed attempts. Tokens are pieces of text the team generated. A “k” means one thousand.
+        <span><a href="https://arxiv.org/html/2609.35928v1#A6.T18">Table 18</a> · <a href="https://spindro.github.io/files/model-labels.csv" download>Download data (CSV)</a></span>
+    </figcaption>
+</figure>
+<script>
+    const study = document.querySelector('.label-study');
+    const experiment = study.querySelector('select');
+    const trials = study.querySelectorAll('.trial');
+    function showExperiment() {
+        trials.forEach((trial, i) => { trial.hidden = i !== experiment.selectedIndex; });
+    }
+    experiment.addEventListener('change', showExperiment);
+    showExperiment();
+    experiment.parentElement.hidden = false;
+</script>
+
+<h2 id="what-the-results-show">What the results show</h2>
+<p>With <strong>12 agents voting for a leader</strong>, showing accurate names reduced success from 99% to 86%. The team also generated about 208,000 tokens per run, compared with 114,000 when names were hidden. The agents exchanged more text and reached agreement less often.</p>
+<p><strong>Across the cooperative games</strong>, success fell from 96% to 81%. You can reproduce those rounded figures from the CSV by averaging the success rates for all three Leader Election team sizes and the 9- and 12-agent Exclusion teams, first with hidden names and then with accurate names.</p>
+<p>Why leave out the 25-agent Exclusion game? Even with names hidden, only 8% of teams succeeded. The paper reports it separately because so few teams finished. GPQA-Diamond asks a different question. A team has to agree on a leader <em>and</em> get the science question right.</p>
+<section class="contact-note" aria-labelledby="next">
+<h2 id="next">What would you test next?</h2>
+<p>If you saw the same advice twice, how would you tell whether it came from two independent observations or one repeated mistake?</p>
+<div class="lab-jumps">
+<a href="https://spindro.github.io/students/#cooperation">Explore a thesis idea <span aria-hidden="true">→</span></a>
+<a href="https://spindro.github.io/collaborate/#ai-teams">Discuss a research pilot <span aria-hidden="true">→</span></a>
+</div>
+</section>
+</div>
+</article>
+
+        </main>
+
+<footer class="site-footer">
+    <div class="footer-main">
+        <ul class="social-links" aria-label="Profile and contact links">
+            <li><a href="mailto:indro.spinelli@uniroma1.it">Email</a></li>
+            <li><a href="https://github.com/spindro">GitHub</a></li>
+            <li><a href="https://scholar.google.com/citations?user=0glmB_UAAAAJ&amp;hl=en">Google Scholar</a></li>
+            <li><a href="https://orcid.org/0000-0003-1963-3548">ORCID</a></li>
+            <li><a href="https://twitter.com/IndroSpinelli">Twitter</a></li>
+            <li><a href="https://www.linkedin.com/in/indro-spinelli-770380123/">LinkedIn</a></li>
+        </ul>
+
+    </div>
+    <div class="footer-bottom">
+        <span>© Indro Spinelli</span>
+        <span>Sapienza University of Rome</span>
+        <a href="https://spindro.github.io/privacy/">Privacy policy</a>
+    </div>
+</footer>
+
+</div>
+
+</body>
+
+</html>

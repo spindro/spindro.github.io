@@ -6,50 +6,55 @@
     <meta name="referrer" content="no-referrer">
     <meta name="theme-color" content="#f4f3ef">
     <meta name="color-scheme" content="light dark">
-    
     <script>(()=>{const s="color-theme",n=document.documentElement,o=window.matchMedia("(prefers-color-scheme: dark)");let e=null;try{const t=localStorage.getItem(s);(t==="light"||t==="dark")&&(e=t)}catch{}const t=e=>{n.dataset.theme=e,document.querySelector('meta[name="theme-color"]').content=e==="dark"?"#151613":"#f4f3ef";const t=document.querySelector("[data-theme-toggle]");t&&(t.title=e==="dark"?"Switch to light mode":"Switch to dark mode",t.setAttribute("aria-label",(e==="dark"?"Dark":"Light")+" theme. "+t.title),t.querySelector("[data-theme-label]").textContent=e==="dark"?"Dark":"Light")};t(e||(o.matches?"dark":"light")),document.addEventListener("DOMContentLoaded",()=>{const o=document.querySelector("[data-theme-toggle]");t(n.dataset.theme),o.hidden=!1,o.addEventListener("click",()=>{e=n.dataset.theme==="dark"?"light":"dark",t(e);try{localStorage.setItem(s,e)}catch{}})}),o.addEventListener("change",n=>{e||t(n.matches?"dark":"light")})})()</script>
     <meta name="author" content="Indro Spinelli">
-    <meta name="description" content="spindro">
-    
-    <meta name="keywords" content="trusthworthy machine learning, academic, graph neural networks">
-    
-
-    <title>Indro Spinelli · Teaching &amp; students</title>
-    <meta property="og:title" content="Indro Spinelli">
+    <title>Teaching &amp; students · Indro Spinelli</title>
+    <meta name="description" content="Indro Spinelli’s 2026–27 courses at Sapienza, AAF 1149 credit instructions and thesis ideas in cooperative AI, AI safety and robotics.">
+    <meta property="og:title" content="Teaching &amp; students · Indro Spinelli">
     <meta property="og:type" content="website">
-    <meta property="og:description" content="spindro">
-    <meta name="twitter:title" content="Indro Spinelli">
+    <meta property="og:site_name" content="Spinelli’s Lab">
+    <meta property="og:description" content="Indro Spinelli’s 2026–27 courses at Sapienza, AAF 1149 credit instructions and thesis ideas in cooperative AI, AI safety and robotics.">
+    <meta property="og:url" content="https://spindro.github.io/teaching/">
+    <meta property="og:image" content="https://spindro.github.io/img/pp.jpeg">
+    <meta property="og:image:alt" content="Indro Spinelli">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Teaching &amp; students · Indro Spinelli">
+    <meta name="twitter:description" content="Indro Spinelli’s 2026–27 courses at Sapienza, AAF 1149 credit instructions and thesis ideas in cooperative AI, AI safety and robotics.">
+    <meta name="twitter:image" content="https://spindro.github.io/img/pp.jpeg">
+    <meta name="twitter:image:alt" content="Indro Spinelli">
     <link rel="canonical" href="https://spindro.github.io/teaching/">
+    <link rel="alternate" type="application/rss+xml" href="https://spindro.github.io/index.xml" title="Spinelli’s Lab research and news">
     <link rel="icon" type="image/svg+xml" href="https://spindro.github.io/favicon.svg?v=5">
 
     <link rel="preload" href="https://spindro.github.io/fonts/iAWriterQuattroS-Regular.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="https://spindro.github.io/fonts/IBM-Plex-Serif-Variable-Italic.woff2" as="font" type="font/woff2" crossorigin>
-
-    
-    <link rel="stylesheet" href="https://spindro.github.io/theme.91ece0224077c032455842c07601804965f2e1eb2b564034daa3c1770b136737.css">
-    
+    <link rel="preload" href="https://spindro.github.io/fonts/IBM-Plex-Serif-Variable.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="https://spindro.github.io/theme.c31191dbfd1e9e521087cdb0f4901388b0743773c5fa1e7c73e70b89ce85a16c.css">
 </head>
 <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
     <div class="site-shell">
 <header class="site-header">
-    <a href="https://spindro.github.io/" class="brand" aria-label="Indro Spinelli — Home">
-        Indro Spinelli
+    <a href="https://spindro.github.io/" class="brand" aria-label="Spinelli’s Lab · Indro Spinelli · Home">
+        Spinelli’s Lab
     </a>
 
 <nav class="site-nav" aria-label="Main navigation">
     <ul>
-    
-    
-        
-        <li><a href="https://spindro.github.io/publications">Publications</a></li>
-    
-        
-        <li><a href="https://spindro.github.io/activities">Activities</a></li>
-    
-        
-        <li><a href="https://spindro.github.io/teaching" aria-current="page">Teaching</a></li>
-    
+        <li>
+            <a href="https://spindro.github.io/students/">Students</a>
+        </li>
+        <li>
+            <a href="https://spindro.github.io/collaborate/"><span class="nav-long">Collaborate</span><span class="nav-short">Partner</span></a>
+        </li>
+        <li>
+            <a href="https://spindro.github.io/publications/"><span class="nav-long">Publications</span><span class="nav-short">Papers</span></a>
+        </li>
+        <li>
+            <a href="https://spindro.github.io/teaching/" aria-current="page">Teaching</a>
+        </li>
+        <li>
+            <a href="https://spindro.github.io/activities/">Activities</a>
+        </li>
     </ul>
 </nav>
 
@@ -65,77 +70,71 @@
     </button>
 </header>
 <main id="main-content" class="content-main page--teaching">
-            
 <article class="content-page">
-    
     <h1 class="sr-only">Teaching &amp; students</h1>
-    
-    
     <div class="prose"><div class="teaching-support">
 <section class="teaching-card thesis-note" aria-labelledby="thesis">
-<h2 id="thesis">Thesis</h2>
-<p>Possible thesis projects in Spinelli’s Lab include:</p>
+<h2 id="thesis">Thesis projects</h2>
+<p>What would you like to investigate?</p>
 <ul>
-<li><strong>Physical AI.</strong> Build a simulation of a tabletop task from video and use it to evaluate a robot policy. The goal is to find which visual and physical details matter for transfer to new scenes or a real robot.</li>
-<li><strong>AI Safety.</strong> Benchmark how a vision-language agent handles ambiguous instructions or missing information in simulation. The goal is to measure when asking for clarification or pausing reduces errors without blocking routine tasks.</li>
-<li><strong>Cooperative AI.</strong> Compare how agents coordinate when each sees a different part of a shared task. The goal is to understand when communication and shared memory improve task success and how much information agents need to exchange.</li>
+<li><a href="https://spindro.github.io/students/#cooperation">Cooperative AI</a> · Can shared memory help agents plan a route?</li>
+<li><a href="https://spindro.github.io/students/#safety">AI safety</a> · When should a robot ask for clarification?</li>
+<li><a href="https://spindro.github.io/students/#physical-ai">Physical AI</a> · Which details of a simulated scene change the outcome of a grasp?</li>
 </ul>
-<p>A bachelor’s thesis can focus on reproducing a baseline or designing a small benchmark. A master’s thesis can extend the method and evaluate it across several settings. If you’re interested, <a href="mailto:indro.spinelli@uniroma1.it">email me</a> with the topic you’d like to explore and a short note on your background.</p>
+<p>See the <a href="https://spindro.github.io/students/#projects">first experiments and how to get in touch</a> for bachelor’s and master’s theses.</p>
 </section>
 <section class="teaching-card student-roster" aria-labelledby="students">
 <h2 id="students">Students</h2>
-<p>PhD students in Spinelli&rsquo;s Lab:</p>
+<p>PhD students</p>
 <ul>
-<li><strong>Xuanhao Fan</strong></li>
-<li><strong>Xavier Del Giudice</strong></li>
+    <li><strong>Xuanhao Fan</strong></li>
+    <li><strong>Xavier Del Giudice</strong></li>
 </ul>
-<p>Undergraduate students:</p>
+<p>Undergraduate students</p>
 <ul>
-<li><strong>Bora Tasdemir</strong></li>
-<li><strong>Eric Adam</strong></li>
-<li><strong>Giuseppe Stillitano</strong></li>
+    <li><strong>Bora Tasdemir</strong></li>
+    <li><strong>Eric Adam</strong></li>
+    <li><strong>Giuseppe Stillitano</strong></li>
 </ul>
+<p><a href="https://spindro.github.io/students/#people">Meet the group</a></p>
 </section>
 </div>
 <div class="section-divider" aria-hidden="true"></div>
 <h2 id="courses">Courses</h2>
+<p>For class materials and announcements, join your course’s Google Classroom with your <code>@studenti.uniroma1.it</code> account. Check the <a href="https://corsidilaurea.uniroma1.it/en/docente/8436bfd2acec3b603a44c49e144bfa1bfed17aae4e5ebd23cf01d3bb">Sapienza course catalogue</a> for course details.</p>
 <div class="teaching-courses">
 <section class="teaching-card" aria-labelledby="fundamentalsfoundation-of-data-science">
 <span class="course-number" aria-hidden="true">01</span>
-<h3 id="fundamentalsfoundation-of-data-science">Fundamentals/Foundation of Data Science</h3>
-<p>Data Science and Computer Science · a.y. 2026–27
-<sm>
-Join the dedicated Google Classroom using your <code>@studenti.uniroma1.it</code> institutional account.
-</sm></p>
+<h3 id="fundamentalsfoundation-of-data-science">Fundamentals of Data Science</h3>
+<p>Data Science · 2026–27</p>
+</section>
+<section class="teaching-card" aria-labelledby="foundations-of-data-science">
+<span class="course-number" aria-hidden="true">02</span>
+<h3 id="foundations-of-data-science">Foundations of Data Science</h3>
+<p>Computer Science · 2026–27</p>
 </section>
 <section class="teaching-card" aria-labelledby="data-management-and-analysis-unit-1">
-<span class="course-number" aria-hidden="true">02</span>
+<span class="course-number" aria-hidden="true">03</span>
 <h3 id="data-management-and-analysis-unit-1">Data Management and Analysis Unit 1</h3>
-<p>Applied Computer Science and Artificial Intelligence · a.y. 2026–27
-<sm>
-Join the dedicated Google Classroom using your <code>@studenti.uniroma1.it</code> institutional account.
-</sm></p>
+<p>Applied Computer Science and Artificial Intelligence · 2026–27</p>
 </section>
 <section class="teaching-card" aria-labelledby="machine-learning">
-<span class="course-number" aria-hidden="true">03</span>
+<span class="course-number" aria-hidden="true">04</span>
 <h3 id="machine-learning">Machine Learning</h3>
-<p>Informatica · a.y. 2026–27
-<sm>
-Join the dedicated Google Classroom using your <code>@studenti.uniroma1.it</code> institutional account.
-</sm></p>
+<p>Informatica · 2026–27</p>
 </section>
 </div>
 <div class="section-divider" aria-hidden="true"></div>
 <section class="teaching-panel" aria-labelledby="aaf-1149-earning-3-credits">
 <div class="teaching-panel-heading">
-<h2 id="aaf-1149-earning-3-credits">AAF 1149: Earning 3 credits</h2>
+<h2 id="aaf-1149-earning-3-credits">Earning 3 credits for AAF 1149</h2>
 </div>
 <div class="teaching-panel-body">
-<p>To obtain the 3 credits for AAF activities, students must complete both components:</p>
+<p>Complete both components to earn the three AAF credits.</p>
 <div class="aaf-components">
 <ol>
-<li><strong>One Training Camp</strong> (compulsory; no substitutions permitted).</li>
-<li><strong>One elective component:</strong>
+<li><strong>One Training Camp</strong> is compulsory. No substitutions are permitted.</li>
+<li><strong>One elective component</strong> from this list
 <ul>
 <li>A Hackathon</li>
 <li>A second Training Camp</li>
@@ -149,7 +148,7 @@ Join the dedicated Google Classroom using your <code>@studenti.uniroma1.it</code
 <h3 id="submission-procedure">Submission procedure</h3>
 </summary>
 <div class="submission-body">
-<p>When registering for the exam, email me with the subject line <strong>[AAF]</strong> and include:</p>
+<p>When registering for the exam, <a href="mailto:indro.spinelli@uniroma1.it?subject=%5BAAF%5D">email me</a> with the subject line <strong>[AAF]</strong>. Include both items below.</p>
 <ul>
 <li>A list of your completed qualifying activities</li>
 <li>All relevant completion certificates as attachments</li>
@@ -166,28 +165,20 @@ Join the dedicated Google Classroom using your <code>@studenti.uniroma1.it</code
 
 <footer class="site-footer">
     <div class="footer-main">
-    
-    
         <ul class="social-links" aria-label="Profile and contact links">
-        
-            <li><a href="mailto:indro.spinelli@uniroma1.it">E-Mail</a></li>
-        
+            <li><a href="mailto:indro.spinelli@uniroma1.it">Email</a></li>
             <li><a href="https://github.com/spindro">GitHub</a></li>
-        
             <li><a href="https://scholar.google.com/citations?user=0glmB_UAAAAJ&amp;hl=en">Google Scholar</a></li>
-        
+            <li><a href="https://orcid.org/0000-0003-1963-3548">ORCID</a></li>
             <li><a href="https://twitter.com/IndroSpinelli">Twitter</a></li>
-        
             <li><a href="https://www.linkedin.com/in/indro-spinelli-770380123/">LinkedIn</a></li>
-        
-        </ul> 
-    
-    
+        </ul>
 
     </div>
     <div class="footer-bottom">
-        <span>© 2024 by Indro Spinelli. <a href='https://spindro.github.io/privacy'>Privacy policy</a>.</span>
+        <span>© Indro Spinelli</span>
         <span>Sapienza University of Rome</span>
+        <a href="https://spindro.github.io/privacy/">Privacy policy</a>
     </div>
 </footer>
 

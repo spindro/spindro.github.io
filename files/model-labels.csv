@@ -1,0 +1,25 @@
+task,agents,labels,success_percent,mean_rounds,mean_tokens_thousands
+Leader Election,9,Hidden,100,6.9,91
+Leader Election,9,Accurate,96,9.8,161
+Leader Election,9,Shuffled,97,8.3,132
+Leader Election,12,Hidden,99,7.2,114
+Leader Election,12,Accurate,86,10.5,208
+Leader Election,12,Shuffled,96,8.8,166
+Leader Election,25,Hidden,99,7.9,216
+Leader Election,25,Accurate,84,10.9,403
+Leader Election,25,Shuffled,85,11.0,411
+Exclusion,9,Hidden,100,12.0,166
+Exclusion,9,Accurate,88.7,13.9,227
+Exclusion,9,Shuffled,95,13.3,211
+Exclusion,12,Hidden,82.5,17.3,219
+Exclusion,12,Accurate,50,18.8,295
+Exclusion,12,Shuffled,57.5,18.8,274
+Exclusion,25,Hidden,8,29.9,623
+Exclusion,25,Accurate,0,30.0,711
+Exclusion,25,Shuffled,0,30.0,731
+GPQA-Diamond,9,Hidden,81.8,8.4,316
+GPQA-Diamond,9,Accurate,75,11.0,346
+GPQA-Diamond,9,Shuffled,72,11.5,357
+GPQA-Diamond,12,Hidden,72.2,12.6,395
+GPQA-Diamond,12,Accurate,64.1,14.5,430
+GPQA-Diamond,12,Shuffled,61.9,13.9,404

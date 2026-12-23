@@ -6,50 +6,55 @@
     <meta name="referrer" content="no-referrer">
     <meta name="theme-color" content="#f4f3ef">
     <meta name="color-scheme" content="light dark">
-    
     <script>(()=>{const s="color-theme",n=document.documentElement,o=window.matchMedia("(prefers-color-scheme: dark)");let e=null;try{const t=localStorage.getItem(s);(t==="light"||t==="dark")&&(e=t)}catch{}const t=e=>{n.dataset.theme=e,document.querySelector('meta[name="theme-color"]').content=e==="dark"?"#151613":"#f4f3ef";const t=document.querySelector("[data-theme-toggle]");t&&(t.title=e==="dark"?"Switch to light mode":"Switch to dark mode",t.setAttribute("aria-label",(e==="dark"?"Dark":"Light")+" theme. "+t.title),t.querySelector("[data-theme-label]").textContent=e==="dark"?"Dark":"Light")};t(e||(o.matches?"dark":"light")),document.addEventListener("DOMContentLoaded",()=>{const o=document.querySelector("[data-theme-toggle]");t(n.dataset.theme),o.hidden=!1,o.addEventListener("click",()=>{e=n.dataset.theme==="dark"?"light":"dark",t(e);try{localStorage.setItem(s,e)}catch{}})}),o.addEventListener("change",n=>{e||t(n.matches?"dark":"light")})})()</script>
     <meta name="author" content="Indro Spinelli">
-    <meta name="description" content="spindro">
-    
-    <meta name="keywords" content="trusthworthy machine learning, academic, graph neural networks">
-    
-
-    <title>Indro Spinelli · News</title>
-    <meta property="og:title" content="Indro Spinelli">
+    <title>News · Indro Spinelli</title>
+    <meta name="description" content="Research news from Indro Spinelli and collaborators, including ICLR 2027 papers, the Robocurve challenge and conference service.">
+    <meta property="og:title" content="News · Indro Spinelli">
     <meta property="og:type" content="website">
-    <meta property="og:description" content="spindro">
-    <meta name="twitter:title" content="Indro Spinelli">
+    <meta property="og:site_name" content="Spinelli’s Lab">
+    <meta property="og:description" content="Research news from Indro Spinelli and collaborators, including ICLR 2027 papers, the Robocurve challenge and conference service.">
+    <meta property="og:url" content="https://spindro.github.io/news/">
+    <meta property="og:image" content="https://spindro.github.io/img/pp.jpeg">
+    <meta property="og:image:alt" content="Indro Spinelli">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="News · Indro Spinelli">
+    <meta name="twitter:description" content="Research news from Indro Spinelli and collaborators, including ICLR 2027 papers, the Robocurve challenge and conference service.">
+    <meta name="twitter:image" content="https://spindro.github.io/img/pp.jpeg">
+    <meta name="twitter:image:alt" content="Indro Spinelli">
     <link rel="canonical" href="https://spindro.github.io/news/">
+    <link rel="alternate" type="application/rss+xml" href="https://spindro.github.io/index.xml" title="Spinelli’s Lab research and news">
     <link rel="icon" type="image/svg+xml" href="https://spindro.github.io/favicon.svg?v=5">
 
     <link rel="preload" href="https://spindro.github.io/fonts/iAWriterQuattroS-Regular.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="https://spindro.github.io/fonts/IBM-Plex-Serif-Variable-Italic.woff2" as="font" type="font/woff2" crossorigin>
-
-    
-    <link rel="stylesheet" href="https://spindro.github.io/theme.91ece0224077c032455842c07601804965f2e1eb2b564034daa3c1770b136737.css">
-    
+    <link rel="preload" href="https://spindro.github.io/fonts/IBM-Plex-Serif-Variable.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="https://spindro.github.io/theme.c31191dbfd1e9e521087cdb0f4901388b0743773c5fa1e7c73e70b89ce85a16c.css">
 </head>
 <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
     <div class="site-shell">
 <header class="site-header">
-    <a href="https://spindro.github.io/" class="brand" aria-label="Indro Spinelli — Home">
-        Indro Spinelli
+    <a href="https://spindro.github.io/" class="brand" aria-label="Spinelli’s Lab · Indro Spinelli · Home">
+        Spinelli’s Lab
     </a>
 
 <nav class="site-nav" aria-label="Main navigation">
     <ul>
-    
-    
-        
-        <li><a href="https://spindro.github.io/publications">Publications</a></li>
-    
-        
-        <li><a href="https://spindro.github.io/activities">Activities</a></li>
-    
-        
-        <li><a href="https://spindro.github.io/teaching">Teaching</a></li>
-    
+        <li>
+            <a href="https://spindro.github.io/students/">Students</a>
+        </li>
+        <li>
+            <a href="https://spindro.github.io/collaborate/"><span class="nav-long">Collaborate</span><span class="nav-short">Partner</span></a>
+        </li>
+        <li>
+            <a href="https://spindro.github.io/publications/"><span class="nav-long">Publications</span><span class="nav-short">Papers</span></a>
+        </li>
+        <li>
+            <a href="https://spindro.github.io/teaching/">Teaching</a>
+        </li>
+        <li>
+            <a href="https://spindro.github.io/activities/">Activities</a>
+        </li>
     </ul>
 </nav>
 
@@ -65,51 +70,39 @@
     </button>
 </header>
 <main id="main-content" class="content-main page--news">
-            
 <article class="content-page">
-    
     <div class="page-heading">
         <h1>News</h1>
     </div>
-    
-    
-    <div class="prose"><p><strong>Dec 2026</strong> <span><a href="https://robocurve.org/blog/open-benchmark-preview/#leaderboard">PINlab placed 5th out of 72 teams in the Robocurve challenge</a>. The organizers shortlisted 34 of our tasks for the robotics benchmark.</span></p>
-<p><strong>Dec 2026</strong> <span>Two of our papers were accepted at <a href="https://iclr.cc/Conferences/2027">ICLR 2027</a>.</span></p>
+    <div class="prose"><p><strong>Dec 2026</strong> <span><a href="https://robocurve.org/blog/open-benchmark-preview/#leaderboard">PINlab placed fifth out of 72 teams in the Robocurve challenge.</a> The organizers shortlisted 34 of our tasks for the robotics benchmark.</span></p>
+<p><strong>Dec 2026</strong> <span><a href="https://iclr.cc/Conferences/2027">ICLR 2027</a> accepted two of our papers, <a href="https://openreview.net/forum?id=KZSwfCEkqN">Model Priming</a> and <a href="https://arxiv.org/abs/2609.35928">Prompted Identity Degrades Cooperation</a>.</span></p>
 <p><strong>Dec 2026</strong> <span>I’m serving as an Area Chair for <a href="https://cvpr.thecvf.com/Conferences/2027">CVPR 2027</a>.</span></p>
-<p><strong>Aug 2026</strong> <span><a href="https://arxiv.org/abs/2604.20348">Bimanual Robot Manipulation via Multi-Agent In-Context Learning</a> is accepted at CoRL 2026.</span></p>
+<p><strong>Aug 2026</strong> <span>CoRL 2026 accepted <a href="https://arxiv.org/abs/2604.20348">Bimanual Robot Manipulation via Multi-Agent In-Context Learning</a>. <a href="https://alesspalma.github.io/bicicle/#real-world">Watch the robot demos</a>.</span></p>
 <p><strong>Aug 2026</strong> <span>Selected as a Best Reviewer at ECCV 2026.</span></p>
 <p><strong>Jun 2026</strong> <span>Received the Best Reviewer Award at CVPR 2026.</span></p>
-<p><strong>Jun 2026</strong> <span><a href="https://arxiv.org/abs/2603.23149">Describe-Then-Act: Proactive Agent Steering via Distilled Language-Action World Models</a> is accepted at ECCV 2026.</span></p>
-<p><strong>Jun 2026</strong> <span>Robots Ask the Way: Communication-Enabled Social Navigation is accepted at IROS 2026.</span></p>
-<p><strong>Feb 2026</strong> <span><a href="https://arxiv.org/abs/2506.07891">Video Unlearning</a> is accepted at ICLR 2026.</span></p></div>
+<p><strong>Jun 2026</strong> <span>ECCV 2026 accepted <a href="https://arxiv.org/abs/2603.23149">Describe-Then-Act: Proactive Agent Steering via Distilled Language-Action World Models</a>.</span></p>
+<p><strong>Jun 2026</strong> <span>IROS 2026 accepted <a href="https://arxiv.org/abs/2607.01044">Robots Ask the Way: Communication-Enabled Social Navigation</a>.</span></p>
+<p><strong>Feb 2026</strong> <span>ICLR 2026 accepted <a href="https://arxiv.org/abs/2506.07891">Video Unlearning</a>.</span></p></div>
 </article>
 
         </main>
 
 <footer class="site-footer">
     <div class="footer-main">
-    
-    
         <ul class="social-links" aria-label="Profile and contact links">
-        
-            <li><a href="mailto:indro.spinelli@uniroma1.it">E-Mail</a></li>
-        
+            <li><a href="mailto:indro.spinelli@uniroma1.it">Email</a></li>
             <li><a href="https://github.com/spindro">GitHub</a></li>
-        
             <li><a href="https://scholar.google.com/citations?user=0glmB_UAAAAJ&amp;hl=en">Google Scholar</a></li>
-        
+            <li><a href="https://orcid.org/0000-0003-1963-3548">ORCID</a></li>
             <li><a href="https://twitter.com/IndroSpinelli">Twitter</a></li>
-        
             <li><a href="https://www.linkedin.com/in/indro-spinelli-770380123/">LinkedIn</a></li>
-        
-        </ul> 
-    
-    
+        </ul>
 
     </div>
     <div class="footer-bottom">
-        <span>© 2024 by Indro Spinelli. <a href='https://spindro.github.io/privacy'>Privacy policy</a>.</span>
+        <span>© Indro Spinelli</span>
         <span>Sapienza University of Rome</span>
+        <a href="https://spindro.github.io/privacy/">Privacy policy</a>
     </div>
 </footer>
 
