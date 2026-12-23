@@ -1,24 +1,24 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Spinelli’s Lab · Research and news</title>
+    <title>Indro Spinelli · Research and news</title>
     <link>https://spindro.github.io/</link>
-    <description>Indro Spinelli’s research group at Sapienza University of Rome studies cooperation between AI agents, robot learning and AI safety.</description>
+    <description>Indro Spinelli’s academic website at Sapienza University of Rome. Research, publications, teaching and academic activities in AI, computer vision and robotics.</description>
     <language>en</language>
     <atom:link href="https://spindro.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>News</title>
+      <link>https://spindro.github.io/news/</link>
+      <guid>https://spindro.github.io/news/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 &#43;0000</pubDate>
+      <description>Updates from Indro Spinelli on ICLR 2027 papers, the Robocurve challenge, conference service and AMD’s donation of two Radeon AI PRO R9700 GPUs.</description>
+    </item>
     <item>
       <title>How model labels affect AI cooperation</title>
       <link>https://spindro.github.io/research/identity/</link>
       <guid>https://spindro.github.io/research/identity/</guid>
       <pubDate>Wed, 23 Dec 2026 00:00:00 &#43;0000</pubDate>
       <description>Compare how 9, 12 or 25 AI agents performed when model names were hidden, accurate or shuffled in Xavier Del Giudice’s ICLR 2027 study.</description>
-    </item>
-    <item>
-      <title>News</title>
-      <link>https://spindro.github.io/news/</link>
-      <guid>https://spindro.github.io/news/</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 &#43;0000</pubDate>
-      <description>Research news from Indro Spinelli and collaborators, including ICLR 2027 papers, the Robocurve challenge and conference service.</description>
     </item>
   </channel>
 </rss>
